@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Ali Eren 👋
 
-<!--
-**Arsedy/Arsedy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineering** student focused on **Backend Development** and **AI / Machine Learning**.
 
-Here are some ideas to get you started:
+- 💻 Backend: building APIs and services with **Java (Spring Boot)** and **C# (.NET / ASP.NET Core)**
+- 🤖 ML: developing models in **Python** using **scikit-learn** and **PyTorch**
+- 🧠 Interests: clean architecture, scalable systems, data-driven products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I work with
+**Backend:** Java, Spring Boot, C#, .NET / ASP.NET Core, REST APIs, SQL  
+**AI/ML:** Python, scikit-learn, PyTorch, data preprocessing, model training  
+**Tools:** Git, Docker, Linux
+
+### Currently
+- Improving my backend system design & API skills
+- Turning ML experiments into deployable services
+
