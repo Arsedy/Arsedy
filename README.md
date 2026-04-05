@@ -2,7 +2,7 @@
 
 I'm a **Software Engineering** student focused on **Backend Development** and **AI / Machine Learning**.
 
-- 💻 Backend: building APIs and services with **Java (Spring Boot)** and **C# (.NET / ASP.NET Core)**
+- 💻 Backend: building APIs and services with **Java (Spring Boot)** , **C# (.NET / ASP.NET Core)** and **Python (FastApi , Flask and Django) **
 - 🤖 ML: developing models in **Python** using **scikit-learn** and **PyTorch**
 - 🧠 Interests: clean architecture, scalable systems, data-driven products
 
