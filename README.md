@@ -1,17 +1,23 @@
-## Hi, I'm Ali Eren 👋
+# Hi, I'm Ali Eren 👋
 
-I'm a **Software Engineering** student focused on **Backend Development** and **AI / Machine Learning**.
+I'm a **Software Engineering** student focused on **Backend Development** and **AI / Machine Learning**. I love building scalable systems and integrating intelligent features into modern applications.
 
-- 💻 Backend: building APIs and services with **Java (Spring Boot)** , **C# (.NET / ASP.NET Core)** and **Python (FastApi , Flask and Django) **
-- 🤖 ML: developing models in **Python** using **scikit-learn** and **PyTorch**
-- 🧠 Interests: clean architecture, scalable systems, data-driven products
+### 🚀 What I Do
 
-### Tech I work with
-**Backend:** Java, Spring Boot, C#, .NET / ASP.NET Core, REST APIs, SQL  
-**AI/ML:** Python, scikit-learn, PyTorch, data preprocessing, model training  
-**Tools:** Git, Docker, Linux
+- 💻 **Backend:** Building robust APIs and services with **Java (Spring Boot)**, **C# (.NET / ASP.NET Core)**, and **Python (FastAPI, Flask, Django)**.
+- 🤖 **AI & ML:** Developing machine learning models using **scikit-learn** and **PyTorch**, and actively building and integrating **Ollama AI agents** for intelligent automation.
+- 🧠 **Interests:** Clean architecture, scalable systems, data-driven products, and applied artificial intelligence.
 
-### Currently
-- Improving my backend system design & API skills
-- Turning ML experiments into deployable services
+### 🛠️ Tech I Work With
 
+- **Backend & APIs:** Java, Spring Boot, C#, .NET / ASP.NET Core, Python, REST APIs, SQL
+- **AI / ML:** Python, PyTorch, scikit-learn, Ollama, AI Agents, Data Preprocessing, Model Training
+- **Tools & DevOps:** Git, Docker, Linux
+
+### 🌱 Currently Exploring
+
+- 🤖 Deep diving into **Ollama AI agents** and exploring agentic workflows.
+- 🏗️ Improving my backend system design and API architectural skills.
+- 🚀 Turning machine learning experiments into production-ready, deployable services.
+
+---
