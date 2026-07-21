@@ -10,9 +10,9 @@ I'm a **Software Engineering** student focused on **Backend Development** and **
 
 ### 🛠️ Tech I Work With
 
-- **Backend & APIs:** Java, Spring Boot, C#, .NET / ASP.NET Core, Python, REST APIs, SQL
+- **Backend & APIs:** C#, .NET / ASP.NET Core,  Java, Spring Boot, Python, REST APIs, SQL
 - **AI / ML:** Python, PyTorch, scikit-learn, Ollama, AI Agents, Data Preprocessing, Model Training
-- **Tools & DevOps:** Git, Docker, Linux
+- **Tools & DevOps:** Git, Docker, Linux, Kubernetes 
 
 ### 🌱 Currently Exploring
 
