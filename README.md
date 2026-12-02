@@ -19,8 +19,8 @@ I enjoy designing scalable backend systems and integrating practical machine lea
 
 ### Featured Work
 - **[FraudDetection](https://github.com/Arsedy/FraudDetection)** — Hybrid financial fraud detection system (.NET 9, ML.NET, Blazor, PostgreSQL, Redis, Docker).
-- **[health-ai](https://github.com/Arsedy/health-ai)** — Local AI hospital assistant recommending departments & doctors via Ollama.
 - **[InterviewReady](https://github.com/Arsedy/InterviewReady)** — Local-first DSA & System Design practice platform with optional Ollama AI coaching.
+- **[health-ai](https://github.com/Arsedy/health-ai)** — Local AI hospital assistant recommending departments & doctors via Ollama.
 
 ### Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-eren-ozer)
